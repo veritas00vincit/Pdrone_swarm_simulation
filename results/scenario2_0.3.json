@@ -1,0 +1,14 @@
+{
+    "consensus": {
+        "convergence_time": "49.87\u00b117.05",
+        "task_success": "0.00\u00b10.00",
+        "avg_formation_error": "nan\u00b1nan",
+        "avg_connectivity": "100.00\u00b10.00"
+    },
+    "mappo": {
+        "convergence_time": "100.00\u00b10.00",
+        "task_success": "0.00\u00b10.00",
+        "avg_formation_error": "nan\u00b1nan",
+        "avg_connectivity": "100.00\u00b10.00"
+    }
+}
